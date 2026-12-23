@@ -195,5 +195,29 @@ I welcome opportunities to exchange ideas, contribute to scientific projects and
 
 *Understanding the atmosphere and the ocean through mathematics, numerical modelling and scientific research.*
 
+## 🛠️ Technical Skills
+
+### Programming Languages
+![MATLAB](https://img.shields.io/badge/MATLAB-orange?style=for-the-badge&logo=mathworks&logoColor=white)
+![Python](https://img.shields.io/badge/Python-blue?style=for-the-badge&logo=python&logoColor=white)
+![Fortran](https://img.shields.io/badge/Fortran-734F96?style=for-the-badge&logo=fortran&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+
+### Scientific Computing & Tools
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![QGIS](https://img.shields.io/badge/QGIS-589632?style=for-the-badge&logo=qgis&logoColor=white)
+
+### Atmospheric and Ocean Modelling
+![WRF](https://img.shields.io/badge/WRF-Atmospheric_Modelling-blue?style=for-the-badge)
+![CROCO](https://img.shields.io/badge/CROCO-Ocean_Modelling-0077B6?style=for-the-badge)
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=DONFACK-RONIS&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=DONFACK-RONIS&layout=compact&theme=tokyonight&hide_border=true)
+
 **DONFACK RONIS**  
 Meteorological Engineer | Climate Science | Atmospheric and Ocean Modelling
