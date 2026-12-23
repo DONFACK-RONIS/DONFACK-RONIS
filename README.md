@@ -194,7 +194,7 @@ I welcome opportunities to exchange ideas, contribute to scientific projects and
 ### SCIENTIFIC VISION
 
 *Understanding the atmosphere and the ocean through mathematics, numerical modelling and scientific research.*
-
+---
 ## 🛠️ Technical Skills
 
 ### Programming Languages
